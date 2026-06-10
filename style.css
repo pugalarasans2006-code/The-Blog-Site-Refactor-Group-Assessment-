@@ -1,0 +1,45 @@
+/* Custom Styles for Blog Site Refactor */
+
+/* 1. Smooth scrolling for an upgraded user experience */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 2. Ensure the sticky footer layout functions perfectly */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* 3. Consistency fixes for cards and sidebars */
+.card, .aside-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+/* Subtle hover effect for blog posts to show polish */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* 4. Ensure navigation contrast matches theme selections */
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+/* 5. Custom utility override (if you want a specific custom primary color accent) */
+/* Un-comment this section if your team wants to choose a custom theme color instead of Bootstrap's default blue
+:root {
+  --bs-primary: #5a42e5; 
+  --bs-primary-rgb: 90, 66, 229;
+}
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+*/
